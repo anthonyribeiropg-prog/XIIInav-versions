@@ -64,7 +64,7 @@ La barre, les menus, l'accueil et les réglages sont dessinés en Rust, sans pag
 | Bloqueur de publicités intégré | Oui | Non | Non |
 | Accord demandé avant chaque téléchargement | Oui, par défaut | En option | En option |
 | Historique chiffré sur le disque | Oui | Non | Non |
-| Programme signé auprès de Windows | **Pas encore** | Oui | Oui |
+| Programme signé auprès de Windows | **Non** | Oui | Oui |
 | Équipe de sécurité et primes aux chercheurs | **Non** | Oui | Oui |
 
 **Ce que XIIInav ajoute**
@@ -86,4 +86,4 @@ XIIInav est jeune, fait par une seule personne, et n'a pas été audité par un 
 
 1. **[Télécharge la dernière version](../../releases/latest)**, le fichier `XIIInav-….zip`.
 2. Décompresse-le et ouvre `xiiinav.exe`. Pas besoin d'être administrateur.
-3. Windows affiche « Windows a protégé votre ordinateur », car le programme n'est pas encore signé : *Informations complémentaires*, puis *Exécuter quand même*. Seulement si le fichier vient de cette page.
+3. Windows affiche « Windows a protégé votre ordinateur », car le programme n'est pas signé : *Informations complémentaires*, puis *Exécuter quand même*. Seulement si le fichier vient de cette page.
